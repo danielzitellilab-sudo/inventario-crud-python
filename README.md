@@ -15,7 +15,7 @@ Es la entrega final del curso de Python para Talento Tech (CRUD, funciones y bas
 
 ## Cómo correrlo
 
-Necesitás Python 3.10.
+Necesitás Python 3.10 o superior.
 
 1. Cloná el repo o descargalo como ZIP, y abrí una terminal en la carpeta.
 2. (Opcional) Instalá `colorama` para ver el menú y los mensajes con colores:
@@ -33,6 +33,16 @@ Necesitás Python 3.10.
 Sin `colorama` funciona igual, solo que sin colores.
 
 Si no existe `inventario.db`, la primera vez que lo corrés se crea sola y se carga con 23 productos de almacén de ejemplo, para que puedas probar todo enseguida. Si querés volver a ese estado inicial, borrá `inventario.db` y ejecutá de nuevo.
+
+## Tests
+
+Los tests usan `unittest`, que viene con Python, y una base temporal, así que no modifican `inventario.db`:
+
+```
+python -m unittest
+```
+
+Cubren las consultas (alta, edición, baja, búsquedas, stock bajo y rollback ante un error) y las validaciones de lo que se ingresa.
 
 ## Así se ve el menú
 
@@ -55,6 +65,7 @@ SISTEMA DE GESTION DE INVENTARIO
 | `conexion.py` | Conexión con SQLite y creación de la tabla |
 | `funciones_sql.py` | Todas las consultas a la base de datos (el CRUD puro) |
 | `funciones.py` | Validaciones, mensajes con color y las funcionalidades del menú |
+| `test_inventario.py` | Tests de las consultas y las validaciones |
 | `inventario.db` | La base de datos |
 
 ## La tabla `productos`
