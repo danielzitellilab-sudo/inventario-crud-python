@@ -1,4 +1,4 @@
-# Inventario CRUD con Python y SQLite
+# Inventario: CRUD en terminal (Python 3)
 
 Un sistema de inventario chiquito que corre en la terminal. Podés cargar productos, verlos, editarlos, borrarlos, buscarlos y sacar un reporte de lo que se está quedando sin stock. Todo se guarda en una base de datos SQLite, así que los datos siguen ahí cuando cerrás el programa.
 
